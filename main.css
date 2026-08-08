@@ -1,0 +1,273 @@
+
+body{
+  margin: 0px;
+  padding: 0px;
+  background-color: #efdbc5;
+
+}
+.header{
+  margin-bottom: 130px;
+}
+.logo{
+  display:flex;
+  margin: 0px;
+  padding: 0px;
+}
+
+.logo img{
+  
+  width: 300px;
+  height: auto;
+margin-left: 70px;
+border-radius: 120px;
+margin-top: 40px;
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease ;
+}
+.logo p{
+  margin-left: 200px;
+    margin-right: 50px;
+margin-top: 70px;
+ line-height: 40px;
+ font-size:clamp(25px,2vw,40px);
+  color: #7b3f06;
+text-align-last: right;
+text-align: justify;
+   font-weight: 500; 
+word-spacing: 3px;
+}
+
+
+.header h1{
+  white-space: nowrap;
+ color: #7b3f06;
+ margin-top: 40px;
+ margin-left: 60px;
+ font-family: 'Courier New', Courier, monospace;
+ font-size:clamp(45px,2vw,60px);
+margin-bottom: 0px;}
+.header h3{
+  white-space: nowrap;
+   color: #b75308;
+ margin-left: 30px;
+ margin-top: 15px;
+ font-size:clamp(20px,2vw,45px);
+ font-family: 'Courier New', Courier, monospace;
+}
+
+
+.wee{
+  width: 100%;
+  background-color: #ffffff;
+  margin-top: 0px;
+  padding-top:5px;
+  padding-bottom: 5px;
+  direction: rtl;
+}
+
+.we{
+  display: flex;
+  list-style-type:none; 
+gap: 15px;
+margin: 0px;
+padding: 0px; 
+  padding-left: 0px;
+  
+
+ 
+}
+.hamburger{
+  display: none;
+  cursor: pointer;
+ ;
+ 
+}
+.hamburger span{
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: #231202;
+  margin: 5px;
+ 
+}
+
+
+.we li a{
+  color: #7b3f06;
+   margin: 10px;
+}
+.we li a:hover{
+color: #b16e30;
+}
+.we li a:focus{
+  color: #362413;
+}
+
+
+
+.type{
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(350px, 1fr));
+  gap: 30px;
+  margin-left: 90px;
+  margin-top: 60px;
+  justify-content: center;
+}
+.type-card{
+  text-align: center;
+  background-color: #eaf2f4;
+  border-radius: 20px;
+  height: 250px;
+  width: 300px;
+  border: 1px solid  #7b3f06;
+  font-size: clamp(14px,2vw,20px);
+  box-shadow: 0px 10px 100px rgba(0, 0, 0, 0.1);
+}
+.type-card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 8px 10px rgba(0, 0, 0, 0.1);
+}
+img{
+  width: 300px;
+  height: 180px;
+  border-radius: 20px 20px 0 0;
+}
+.title{
+ background-color:  #7b3f06;
+ 
+ width:150px;
+ height: 35px;
+ margin-left: 80px;
+ margin-top:20px;
+  border-radius:20px;
+  line-height: 35px;
+  
+}
+
+
+.title:hover{
+  background-color: #b85d09;
+  
+  transform: translateY(5px);
+  box-shadow: 0 8px 10px rgba(0, 0, 0, 0.1);
+
+}
+.tybehala{
+  text-decoration: none;
+  color: #f3d0b0;
+   margin-top: 40px; 
+   padding-top: 20px;
+}
+
+.between{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: larger;
+    margin-bottom: 100px;
+    color: #b75308;
+    direction: rtl;
+    
+
+}
+
+.footer{
+ 
+  padding-top: 40px;
+
+}
+@media (max-width:768px){
+  
+
+    .we{
+        display: none;
+        position: absolute;
+        top:100%;
+        right:0px;
+        width: 220px;
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,.2);
+        z-index: 1000;
+    }
+    .hamburger{
+        display: block;
+        margin-right: 5px;
+    }
+.wee{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+    .we.active{
+        display:flex;
+        flex-direction:column;
+    }
+  .type{
+  gap: 50px;
+  }
+  .logo img{
+    width:250px ;
+    height:auto ;
+    margin: 0px;
+    padding: 0px;
+    margin-top: 80px;
+
+    
+  }
+  .logo{ 
+margin: 0px;
+    display: block;
+  }
+  /* .between{
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  } */
+  .logo p{
+    display: none;
+    
+  }
+
+  .maintitle{
+    padding: 0px;
+    margin: 0px;
+    /* background-color: rgb(189, 224, 224); */
+    /* padding-left:20px ; */
+  }
+  .header {
+     /* background-color: aqua;  */
+   
+         display: flex;
+        flex-direction: column; 
+        align-items: center;     
+        gap: 20px;               
+    }
+  
+    .header h3 {
+      padding-top: 20px;
+        white-space: nowrap;    
+        margin: 0;               
+    }
+    .header a {
+        margin: 0; 
+        white-space: nowrap;      
+    }
+  }
+        @media (max-width: 480px) {
+  .type{
+    margin-left: 50px;
+  }
+
+  .header h1{
+   margin-left: 0px;
+  }
+  .header h3{
+   margin-left:0px ;
+  }
+
+ 
+
+}
